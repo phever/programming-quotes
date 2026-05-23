@@ -1,0 +1,5 @@
+#!/bin/bash
+file="$HOME/.config/fastfetch/splashes.txt"
+if [[ -f "$file" ]]; then
+  shuf -n 1 "$file"
+fi
